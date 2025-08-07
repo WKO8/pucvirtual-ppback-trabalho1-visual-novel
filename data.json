@@ -1,0 +1,16 @@
+{
+  "scenes": [
+    {
+      "image": "quadro1.png",
+      "text_file": "cena1.txt"
+    },
+    {
+      "image": "quadro2.png",
+      "text_file": "cena2.txt"
+    },
+    {
+      "image": "quadro3.png",
+      "text_file": "cena3.txt"
+    }
+  ]
+}
